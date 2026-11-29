@@ -10,7 +10,7 @@
 
 A local-first research workspace for collecting construction-safety sources, preserving their provenance, reviewing evidence, and building reproducible policy, technology, and injury-metric records.
 
-> **Release 1.1.0 (28 November 2026)** adds the anonymized inter-coder reliability files in `reliability/`. **Release 1.0.0 (27 November 2026)** accompanies the manuscript *Mandated but Mismatched? Assessing the Alignment Between Smart Construction Safety Technologies and Reported Injury Hazards in Hong Kong and Singapore*. See [How to cite](#how-to-cite) and [What this release contains](#what-this-release-contains).
+> **Release 1.1.0 (28 November 2026)** adds the anonymized inter-coder reliability files in `reliability/`. **Release 1.0.0 (27 November 2026)** accompanies the manuscript *Mandated but Mismatched? Smart Site Safety Technologies and Reported Injury Hazards in Hong Kong and Singapore*. See [How to cite](#how-to-cite) and [What this release contains](#what-this-release-contains).
 >
 > **Project status:** Research prototype / first usable increment. The application and core workflows are implemented, but most seeded evidence and metrics still require human source review. This is a research workbench, not a safety-management or incident-reporting system.
 
